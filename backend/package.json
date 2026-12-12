@@ -9,8 +9,8 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@google-cloud/speech": "^4.10.0",
-    "@google-cloud/translate": "^6.3.1",
+    "@google-cloud/speech": "^8.3.0",
+    "@google-cloud/translate": "^10.4.0",
     "@signalwire/node": "^2.4.0",
     "body-parser": "1.19.0",
     "cors": "2.8.5",
