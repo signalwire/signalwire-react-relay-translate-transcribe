@@ -8,7 +8,7 @@
     ],
     "main": "src/index.js",
     "dependencies": {
-        "axios": "^0.26.1",
+        "axios": "^0.36.0",
         "react": "18.0.0",
         "react-dom": "18.0.0",
         "react-scripts": "4.0.0"
